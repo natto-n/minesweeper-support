@@ -1,81 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>プライバシーポリシー - Minesweeper</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            line-height: 1.8;
-            color: #333;
-            background: #f5f5f5;
-            padding: 20px;
-        }
-        
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: white;
-            border-radius: 12px;
-            padding: 40px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-        
-        h1 {
-            color: #667eea;
-            margin-bottom: 30px;
-            border-bottom: 3px solid #667eea;
-            padding-bottom: 10px;
-        }
-        
-        h2 {
-            color: #667eea;
-            margin-top: 30px;
-            margin-bottom: 15px;
-            font-size: 1.5em;
-        }
-        
-        p, ul {
-            margin-bottom: 15px;
-        }
-        
-        ul {
-            padding-left: 30px;
-        }
-        
-        .back-link {
-            display: inline-block;
-            margin-top: 30px;
-            color: #667eea;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        
-        .back-link:hover {
-            text-decoration: underline;
-        }
-        
-        .update-date {
-            color: #666;
-            font-size: 0.9em;
-            margin-top: 30px;
-            padding-top: 20px;
-            border-top: 1px solid #eee;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシーポリシー | マインスイーパー – Natto Apps</title>
+  <link rel="canonical" href="https://natto-n.github.io/minesweeper-support/privacy.html">
+  <meta name="theme-color" content="#f6f8f5">
+  <link rel="icon" href="/loft/natto.svg" type="image/svg+xml">
+  <link rel="preload" href="/loft/dm-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/loft/site.css">
+  <link rel="stylesheet" href="/loft/docs/help.css">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("natto-color")==="night")document.documentElement.dataset.theme="night"}catch{}</script>
+  <script defer src="/loft/docs/help.js"></script>
 </head>
-<body>
-    <div class="container">
-        <h1>プライバシーポリシー</h1>
-        
-        <h2>1. 収集する情報</h2>
+<body id="top" class="doc privacy">
+  <a href="#main" class="skip" data-ja="本文へ移動" data-en="Skip to content">本文へ移動</a>
+  <header>
+    <div class="wrap head">
+      <a class="identity" href="/" aria-label="Natto Apps ホーム"><img src="/loft/natto.svg" alt="" width="43" height="43">Natto Apps</a>
+      <nav aria-label="メイン" id="menu">
+        <a href="/#apps"><span data-ja="アプリ一覧" data-en="Apps">アプリ一覧</span></a>
+        <a href="/#about"><span data-ja="プロフィール" data-en="About">プロフィール</span></a>
+        <a href="/#contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg><span data-ja="お問い合わせ" data-en="Contact">お問い合わせ</span></a>
+      </nav>
+      <div class="settings">
+        <button type="button" class="icon-button" id="theme" aria-label="夜の景色に切り替える"><svg class="ic ic-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.6 14.7A9 9 0 0 1 9.3 3.4a9.1 9.1 0 1 0 11.3 11.3Z"></path></svg><svg class="ic ic-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M19 5l-1.4 1.4M5 19l1.4-1.4M19 19l-1.4-1.4"></path></svg></button>
+        <button type="button" class="icon-button" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く"><svg class="ic ic-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"></path></svg><svg class="ic ic-cross" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5.2 5.2 13.6 13.6m0-13.6L5.2 18.8"></path></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+  <div class="locale" lang="ja">
+    <div class="hero-help">
+      <div class="wrap doc-hero">
+        <div class="heading">
+          <p class="byline">マインスイーパー</p>
+          <h1>プライバシーポリシー</h1>
+          <p class="revision">最終更新日：2026年2月14日</p>
+          
+        </div>
+        <img class="object" src="/loft/docs/mine.webp" width="672" height="420" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap doc-switch">
+        <div class="links" role="navigation" aria-label="関連ページ"><a href="index.html">サポート</a><a href="privacy.html" aria-current="page">プライバシーポリシー</a><a href="terms.html">利用規約</a></div>
+      </div>
+    </div>
+    <div class="wrap doc-content" id="body-ja">
+      <aside class="directory-help" aria-label="このページの内容">
+        <details open>
+          <summary>このページの内容</summary>
+          <ul><li class=""><a href="#section-1">収集する情報</a></li><li class=""><a href="#section-2">情報の使用目的</a></li><li class=""><a href="#section-3">第三者への共有</a></li><li class=""><a href="#section-4">データの保存場所</a></li><li class=""><a href="#section-5">App内課金</a></li><li class=""><a href="#section-6">子どもの個人情報</a></li><li class=""><a href="#section-7">セキュリティ</a></li><li class=""><a href="#section-8">プライバシーポリシーの変更</a></li><li class=""><a href="#contact">お問い合わせ</a></li></ul>
+        </details>
+      </aside>
+      <article class="reading"><section id="section-1"><h2>1. 収集する情報</h2>
         <p>当アプリ「Minesweeper」は、以下の情報をお使いのデバイス内にのみ保存します：</p>
         <ul>
             <li>ゲームプレイ統計（総プレイ回数、勝利数、ベストタイム）</li>
@@ -83,7 +60,7 @@
             <li>購入済みのプレミアムコンテンツ情報</li>
         </ul>
         
-        <h2>2. 情報の使用目的</h2>
+        </section><section id="section-2"><h2>2. 情報の使用目的</h2>
         <p>収集した情報は以下の目的でのみ使用されます：</p>
         <ul>
             <li>アプリ内での統計情報の表示</li>
@@ -92,31 +69,41 @@
             <li>ユーザー体験の向上</li>
         </ul>
         
-        <h2>3. 第三者への共有</h2>
+        </section><section id="section-3"><h2>3. 第三者への共有</h2>
         <p>当アプリは、お客様の個人情報を第三者と共有、販売、または開示することは一切ありません。</p>
         
-        <h2>4. データの保存場所</h2>
+        </section><section id="section-4"><h2>4. データの保存場所</h2>
         <p>すべてのデータはお使いのデバイス内にのみ保存されます。クラウドサーバーや外部サーバーへのデータ送信は行いません。</p>
         
-        <h2>5. App内課金</h2>
+        </section><section id="section-5"><h2>5. App内課金</h2>
         <p>課金情報は、Appleのセキュアな決済システムを通じて処理されます。当アプリはお客様のクレジットカード情報やその他の決済情報にアクセスすることはできません。</p>
         
-        <h2>6. 子どもの個人情報</h2>
+        </section><section id="section-6"><h2>6. 子どもの個人情報</h2>
         <p>当アプリは、13歳未満の子どもから故意に個人情報を収集することはありません。</p>
         
-        <h2>7. セキュリティ</h2>
+        </section><section id="section-7"><h2>7. セキュリティ</h2>
         <p>お客様の情報を保護するため、適切なセキュリティ対策を講じています。すべてのデータはデバイス内のセキュアな領域に保存されます。</p>
         
-        <h2>8. プライバシーポリシーの変更</h2>
+        </section><section id="section-8"><h2>8. プライバシーポリシーの変更</h2>
         <p>当プライバシーポリシーは、必要に応じて更新される場合があります。重要な変更がある場合は、アプリ内またはこのページでお知らせします。</p>
         
-        <h2>9. お問い合わせ</h2>
+        </section><section id="contact" class="reach"><h2>9. お問い合わせ</h2>
         <p>プライバシーに関するご質問がある場合は、以下までご連絡ください：</p>
-        <p><strong>Email:</strong> <a href="mailto:natto.appstudio@gmail.com">natto.appstudio@gmail.com</a></p>
+        <p><strong>Email:</strong> <a href="mailto:natto.appstudio@gmail.com" class="mail-link">natto.appstudio@gmail.com</a></p>
         
-        <p class="update-date">最終更新日：2026年2月14日</p>
         
-        <a href="index.html" class="back-link">← トップページに戻る</a>
+        
+        
+    </section></article>
     </div>
+    <footer>
+      <div class="wrap end">
+        <a class="sign" href="/"><img src="/loft/natto.svg" alt="" width="29" height="29">© 2026 Yuma</a>
+        <a class="related" href="index.html">サポート</a>
+        <a class="up" href="#top">ページ上部へ <svg class="ic ic-up" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5"></path></svg></a>
+      </div>
+    </footer>
+  </div>
+  </main>
 </body>
 </html>

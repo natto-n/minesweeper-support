@@ -1,84 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>利用規約 - Minesweeper</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            line-height: 1.8;
-            color: #333;
-            background: #f5f5f5;
-            padding: 20px;
-        }
-        
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: white;
-            border-radius: 12px;
-            padding: 40px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-        
-        h1 {
-            color: #667eea;
-            margin-bottom: 30px;
-            border-bottom: 3px solid #667eea;
-            padding-bottom: 10px;
-        }
-        
-        h2 {
-            color: #667eea;
-            margin-top: 30px;
-            margin-bottom: 15px;
-            font-size: 1.5em;
-        }
-        
-        p, ul {
-            margin-bottom: 15px;
-        }
-        
-        ul {
-            padding-left: 30px;
-        }
-        
-        .back-link {
-            display: inline-block;
-            margin-top: 30px;
-            color: #667eea;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        
-        .back-link:hover {
-            text-decoration: underline;
-        }
-        
-        .update-date {
-            color: #666;
-            font-size: 0.9em;
-            margin-top: 30px;
-            padding-top: 20px;
-            border-top: 1px solid #eee;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>利用規約 | マインスイーパー – Natto Apps</title>
+  <link rel="canonical" href="https://natto-n.github.io/minesweeper-support/terms.html">
+  <meta name="theme-color" content="#f6f8f5">
+  <link rel="icon" href="/loft/natto.svg" type="image/svg+xml">
+  <link rel="preload" href="/loft/dm-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/loft/site.css">
+  <link rel="stylesheet" href="/loft/docs/help.css">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("natto-color")==="night")document.documentElement.dataset.theme="night"}catch{}</script>
+  <script defer src="/loft/docs/help.js"></script>
 </head>
-<body>
-    <div class="container">
-        <h1>利用規約</h1>
-        
-        <h2>1. はじめに</h2>
+<body id="top" class="doc terms">
+  <a href="#main" class="skip" data-ja="本文へ移動" data-en="Skip to content">本文へ移動</a>
+  <header>
+    <div class="wrap head">
+      <a class="identity" href="/" aria-label="Natto Apps ホーム"><img src="/loft/natto.svg" alt="" width="43" height="43">Natto Apps</a>
+      <nav aria-label="メイン" id="menu">
+        <a href="/#apps"><span data-ja="アプリ一覧" data-en="Apps">アプリ一覧</span></a>
+        <a href="/#about"><span data-ja="プロフィール" data-en="About">プロフィール</span></a>
+        <a href="/#contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg><span data-ja="お問い合わせ" data-en="Contact">お問い合わせ</span></a>
+      </nav>
+      <div class="settings">
+        <button type="button" class="icon-button" id="theme" aria-label="夜の景色に切り替える"><svg class="ic ic-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.6 14.7A9 9 0 0 1 9.3 3.4a9.1 9.1 0 1 0 11.3 11.3Z"></path></svg><svg class="ic ic-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M19 5l-1.4 1.4M5 19l1.4-1.4M19 19l-1.4-1.4"></path></svg></button>
+        <button type="button" class="icon-button" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く"><svg class="ic ic-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"></path></svg><svg class="ic ic-cross" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5.2 5.2 13.6 13.6m0-13.6L5.2 18.8"></path></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+  <div class="locale" lang="ja">
+    <div class="hero-help">
+      <div class="wrap doc-hero">
+        <div class="heading">
+          <p class="byline">マインスイーパー</p>
+          <h1>利用規約</h1>
+          <p class="revision">最終更新日：2026年2月14日</p>
+          
+        </div>
+        <img class="object" src="/loft/docs/mine.webp" width="672" height="420" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap doc-switch">
+        <div class="links" role="navigation" aria-label="関連ページ"><a href="index.html">サポート</a><a href="privacy.html">プライバシーポリシー</a><a href="terms.html" aria-current="page">利用規約</a></div>
+      </div>
+    </div>
+    <div class="wrap doc-content" id="body-ja">
+      <aside class="directory-help" aria-label="このページの内容">
+        <details open>
+          <summary>このページの内容</summary>
+          <ul><li class=""><a href="#section-1">はじめに</a></li><li class=""><a href="#section-2">サービス内容</a></li><li class=""><a href="#section-3">App内課金</a></li><li class=""><a href="#section-4">返金ポリシー</a></li><li class=""><a href="#section-5">禁止事項</a></li><li class=""><a href="#section-6">知的財産権</a></li><li class=""><a href="#section-7">免責事項</a></li><li class=""><a href="#section-8">サービスの変更・終了</a></li><li class=""><a href="#section-9">規約の変更</a></li><li class=""><a href="#section-10">準拠法</a></li><li class=""><a href="#contact">お問い合わせ</a></li></ul>
+        </details>
+      </aside>
+      <article class="reading"><section id="section-1"><h2>1. はじめに</h2>
         <p>本利用規約（以下「本規約」）は、Minesweeper（以下「本アプリ」）の利用条件を定めるものです。本アプリをダウンロード、インストール、または使用することにより、お客様は本規約に同意したものとみなされます。</p>
         
-        <h2>2. サービス内容</h2>
+        </section><section id="section-2"><h2>2. サービス内容</h2>
         <p>本アプリは、マインスイーパーゲームを提供するアプリケーションです。以下の機能を含みます：</p>
         <ul>
             <li>3つの難易度レベル（初級・中級・上級）</li>
@@ -87,7 +64,7 @@
             <li>広告の表示（広告削除課金により非表示可能）</li>
         </ul>
         
-        <h2>3. App内課金</h2>
+        </section><section id="section-3"><h2>3. App内課金</h2>
         <p>本アプリは以下の有料コンテンツを提供しています：</p>
         <ul>
             <li>プレミアムテーマ：各¥120（買い切り型）</li>
@@ -95,10 +72,10 @@
         </ul>
         <p>すべての課金は、Appleのapp内課金システムを通じて処理されます。月額課金ではなく、一度購入すれば永続的に利用できます。</p>
         
-        <h2>4. 返金ポリシー</h2>
+        </section><section id="section-4"><h2>4. 返金ポリシー</h2>
         <p>App内課金による購入は、原則として返金いたしません。ただし、技術的な問題により購入したコンテンツが利用できない場合は、お問い合わせください。返金についてはAppleの返金ポリシーに従います。</p>
         
-        <h2>5. 禁止事項</h2>
+        </section><section id="section-5"><h2>5. 禁止事項</h2>
         <p>本アプリの利用にあたり、以下の行為を禁止します：</p>
         <ul>
             <li>本アプリの不正利用</li>
@@ -107,10 +84,10 @@
             <li>チート行為や不正な方法での利用</li>
         </ul>
         
-        <h2>6. 知的財産権</h2>
+        </section><section id="section-6"><h2>6. 知的財産権</h2>
         <p>本アプリに関する著作権、商標権、その他の知的財産権は、開発者に帰属します。</p>
         
-        <h2>7. 免責事項</h2>
+        </section><section id="section-7"><h2>7. 免責事項</h2>
         <p>本アプリは「現状のまま」提供されます。開発者は、以下について一切の責任を負いません：</p>
         <ul>
             <li>本アプリの使用により生じた損害</li>
@@ -119,22 +96,32 @@
             <li>デバイスの不具合</li>
         </ul>
         
-        <h2>8. サービスの変更・終了</h2>
+        </section><section id="section-8"><h2>8. サービスの変更・終了</h2>
         <p>開発者は、事前の通知なく本アプリの内容を変更、または提供を終了することがあります。</p>
         
-        <h2>9. 規約の変更</h2>
+        </section><section id="section-9"><h2>9. 規約の変更</h2>
         <p>本規約は、必要に応じて変更されることがあります。重要な変更がある場合は、アプリ内またはウェブサイトでお知らせします。</p>
         
-        <h2>10. 準拠法</h2>
+        </section><section id="section-10"><h2>10. 準拠法</h2>
         <p>本規約は日本法に準拠し、解釈されるものとします。</p>
         
-        <h2>11. お問い合わせ</h2>
+        </section><section id="contact" class="reach"><h2>11. お問い合わせ</h2>
         <p>本規約に関するご質問は、以下までご連絡ください：</p>
-        <p><strong>Email:</strong> <a href="mailto:natto.appstudio@gmail.com">natto.appstudio@gmail.com</a></p>
+        <p><strong>Email:</strong> <a href="mailto:natto.appstudio@gmail.com" class="mail-link">natto.appstudio@gmail.com</a></p>
         
-        <p class="update-date">最終更新日：2026年2月14日</p>
         
-        <a href="index.html" class="back-link">← トップページに戻る</a>
+        
+        
+    </section></article>
     </div>
+    <footer>
+      <div class="wrap end">
+        <a class="sign" href="/"><img src="/loft/natto.svg" alt="" width="29" height="29">© 2026 Yuma</a>
+        <a class="related" href="index.html">サポート</a>
+        <a class="up" href="#top">ページ上部へ <svg class="ic ic-up" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5"></path></svg></a>
+      </div>
+    </footer>
+  </div>
+  </main>
 </body>
 </html>
